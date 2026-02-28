@@ -1,0 +1,110 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+}
+.navbar {
+  background: white;
+  padding: 15px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+nav>ol{
+    list-style-type: none;
+    display: flex;
+    gap: 40px;
+}
+
+.sublinks{
+    width: 200px;
+    height: 400px;
+    background-color: red;
+    display: none;
+    position: absolute;
+}
+.link:hover>.sublinks{
+    display: block;
+}
+
+.link{
+    position: relative;
+}
+.btn{
+    background-color: #002970;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    padding: 2px 20px 2px 2px;
+}
+.icon{
+ font-size: 2rem;
+}
+
+.icons {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.icons div {
+  text-align: center;
+}
+
+.icons img {
+  width: 40px;
+}
+.top {
+  display: flex;
+  gap: 20px;
+  padding: 30px;
+}
+.left, .right {
+  background: white;
+  border-radius: 15px;
+  padding: 10px;
+}
+
+.left { width: 70%; }
+.right { width: 30%; background: #b3e5fc; }
+
+.offers {
+  display: flex;
+  gap: 20px;
+  padding: 0 30px;
+}
+
+.offer {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  flex: 1;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  padding: 30px;
+}
+
+.card {
+  flex: 1;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.yellow { background: #fff3cd; }
+.blue { background: #dbeafe; }
+.lightblue { background: #e3f2fd; }
+
